@@ -21,7 +21,7 @@
 NYC Yellow Taxi trips from 2024-01-01 to 2025-10-15, joined with hourly Meteostat weather and modelled two ways:
 predicting the fare, and predicting how much a passenger tips.
 
-**My part:** this was a group project of five, and I worked on every stage: the Meteostat weather pull, the
+**My part:** I led this group project of five and worked on every stage: the Meteostat weather pull, the
 time-zone-aware taxi–weather join and Parquet output, the Spark tuning that cut runtime by about 70%, the Docker and
 Dataproc environment, the EDA, both models and the final report.
 
